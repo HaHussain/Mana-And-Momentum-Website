@@ -56,6 +56,11 @@ While in a [[Terrain]] with a [[Elemental Type|Elemental Tag]], you know a spell
 
 When you cast a [[Arts/Spells/index|Spell]] with an [[Elemental Type|Elemental Tag]] that matches the tag of the [[Terrain]] you are in, you may immediately enhance that spell with your [[#Signature Metamagic]] once for free.
 
+## Branching Elements
+
+Once during a [[Scenes|Scene]] or at the start of [[Combat]], you may specify that there is a [[Terrain]] feature with an [[Elemental Type|Elemental Tag]] that matches the terrain you are in.
+The [[Terrain]] feature can be any area that fits within a [[Circle]] **(2 + Flora Level / 2)**. 
+
 # Ideas
 
 Nature
