@@ -4,7 +4,7 @@ tags:
   - Class
 ---
 # Overview
-The druid is the listens and speaks for the planet, manipulating plant life and imbuing the terrain with power to control large swathes of area.
+The Flora is the listens and speaks for the planet, manipulating plant life and imbuing the terrain with power to control large swathes of area.
 
 | Level | Feature |
 | ----- | ------- |
@@ -19,9 +19,42 @@ The druid is the listens and speaks for the planet, manipulating plant life and 
 | 9     |         |
 | 10    |         |
 
-# Features
+# Health
+When you gain a Level in Flora, you gain +1 [[Health Points|Max HP]].
 
-# Class Focuses
+# Spellcasting
+Your base [[Arts/Spells/index|Max Mana]] is 3. Then gain +1 [[Arts/Spells/index|Max Mana]].
+You start with 6 known spells.
+When you gain a Level in Flora, you learn 2 spells.
+
+## Signature Metamagic
+The Flora's Signature Metamagic is [[Expanded Spell]].
+
+![[Expanded Spell]]
+
+# Custom Trigger
+Choose 1 of:
+- When the Flora , gain 1 [[Temporary Mana]].
+- When the Flora , gain 1 [[Temporary Mana]].
+- When the Flora , gain 1 [[Temporary Mana]].
+
+# Fortress Bonus
+The [[Fortress]] gains 
+
+# Abilities
+
+## Terrain Attunement
+
+While in a [[Terrain]] with a [[Elemental Type|Elemental Tag]], you know a spell list depending on that tag, and immediately learn all spells belonging to that spell school.
+
+- [[Elemental Type|Fire]] : [[Burn]]
+- [[Elemental Type|Water]] : 
+- [[Elemental Type|Air]] : [[Spell List: Wind]]
+- [[Elemental Type|Earth]] : [[Spell List: Stone]]
+- [[Elemental Type|Dark]] : 
+- [[Elemental Type|Light]] : 
+
+When you cast a [[Arts/Spells/index|Spell]] with an [[Elemental Type|Elemental Tag]] that matches the tag of the [[Terrain]] you are in, you may immediately enhance that spell with your [[#Signature Metamagic]] once for free.
 
 # Ideas
 
