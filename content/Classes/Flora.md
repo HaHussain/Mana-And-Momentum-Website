@@ -72,3 +72,45 @@ Terrain
 Class Focuses
 - Vines attacks like Illaoi
 - Terrain Focus
+
+%%# Spells:
+
+Flora spells:
+
+
+
+Plant (Nature, Society):
+Create plants, animate plants / fungi / trees, quick growth, overgrow terrain, helps harvests.
+
+Oak, Ash, Elm (Nature, Tech):
+Grow Trees, Build structures from wood like bridges, houses, Animate Tree
+
+Beast (Nature, Physique):
+Summon beast, enhance beasts / animal companion 
+
+Fungi (Nature, Society):
+Create fungi, rot, control/create undead, mind control seed
+
+Pestilence (Nature, Physique):
+Infection, spreading disease, cure disease.
+
+
+
+Adapt (Nature, Physique):
+Adapt to temperature, healing, adapt to water/rain, camouflage, enhance plants/trees/fungi to make them more intense
+
+Shape (Nature, Tech):
+Create paths, create golem, build structures, stone and metal?
+
+
+
+Commune (Nature, Society)
+Talk to animals, commune with nature and the commune with environment 
+
+Weather (Nature):
+Temperature Control, Rain, Supernatural weather
+
+Astro (Nature, Arcane):
+Stellar divination, far sight, create sunlight, something moon related?
+
+%%
