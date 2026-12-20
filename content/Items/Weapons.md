@@ -232,29 +232,29 @@ Tags: [[Melee]] 1, [[One-Handed]]
 # Magic Weapons
 ## Table
 
-| Item Name                                                                    | Damage | Summary                                                                                                   |
-| ---------------------------------------------------------------------------- | ------ | --------------------------------------------------------------------------------------------------------- |
-| **[[#Palm Cuff]]**                                                           | Small  | **1:** <br>**2:**                                                                                         |
-| [[Conduit\|Conduit 1]] [[One-Handed]] [[Grappling]]  [[Orthogonal]]          | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
-| **[[#Wand]]**                                                                | Small  | **1:** [[Quick]]<br>**2:** All [[Strike]] [[Arts/index\|Arts]] become [[Quick\|Quicker]]                  |
-| <tags>[[Conduit\|Conduit 8]] [[One-Handed]]</tags>                           | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
-| **[[#Scepter]]**                                                             | Large  | **1:** Gains [[Line\|Line 5]] <br>**2:** Change [[Conduit#Elements\|Element]] when [[Reload\|Reloading]]. |
-| <tags>[[Conduit\|Conduit 10]] [[One-Handed]] [[Reload]]</tags>               | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
-| **[[#Tome]]**                                                                | Medium | **1:** Learn a [[Metamagic]].<br>**2:** Add 1 [[Metamagic]] to each [[Arts/index\|Art]] used.             |
-| <tags>[[Conduit\|Conduit 15]] [[One-Handed]] [[Slow]]</tags>                 | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
-| **[[#Staff]]**                                                               | Medium | **1:** All [[Arts/index\|Arts]] can use Staff range.<br>**2:**                                            |
-| <tags>[[Conduit\|Conduit 15]] [[Two-Handed]]</tags>                          | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
-| **[[#Orb]]**                                                                 | Medium | **1:** Target from Orb<br>**2:** [[Normal Move\|Moves]] when you [[Move]]                                 |
-| <tags>[[Conduit\|Conduit 5]] [[Two-Handed]] [[Arcing]] [[Deployable]]</tags> | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
-| **[[#Censer]]**                                                              | Medium | **1:** <br>**2:**                                                                                         |
-| <tags>[[Conduit\|Conduit 1]] [[Melee\|Melee 1]] [[One-Handed]]</tags>        | <      | <                                                                                                         |
-|                                                                              | <      | <                                                                                                         |
+| Item Name                                                                        | Damage | Summary                                                                                                   |
+| -------------------------------------------------------------------------------- | ------ | --------------------------------------------------------------------------------------------------------- |
+| **[[#Palm Cuff]]**                                                               | Small  | **1:** <br>**2:**                                                                                         |
+| <tags>[[Conduit\|Conduit 1]] [[One-Handed]] [[Grappling]]  [[Orthogonal]]</tags> | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
+| **[[#Wand]]**                                                                    | Small  | **1:** [[Quick]]<br>**2:** All [[Strike]] [[Arts/index\|Arts]] become [[Quick\|Quicker]]                  |
+| <tags>[[Conduit\|Conduit 8]] [[One-Handed]]</tags>                               | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
+| **[[#Scepter]]**                                                                 | Large  | **1:** Gains [[Line\|Line 5]] <br>**2:** Change [[Conduit#Elements\|Element]] when [[Reload\|Reloading]]. |
+| <tags>[[Conduit\|Conduit 10]] [[One-Handed]] [[Reload]]</tags>                   | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
+| **[[#Tome]]**                                                                    | Medium | **1:** Learn a [[Metamagic]].<br>**2:** Add 1 [[Metamagic]] to each [[Arts/index\|Art]] used.             |
+| <tags>[[Conduit\|Conduit 15]] [[One-Handed]] [[Slow]]</tags>                     | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
+| **[[#Staff]]**                                                                   | Medium | **1:** All [[Arts/index\|Arts]] can use Staff range.<br>**2:**                                            |
+| <tags>[[Conduit\|Conduit 15]] [[Two-Handed]]</tags>                              | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
+| **[[#Orb]]**                                                                     | Medium | **1:** Target from Orb<br>**2:** [[Normal Move\|Moves]] when you [[Move]]                                 |
+| <tags>[[Conduit\|Conduit 5]] [[Two-Handed]] [[Deployable]]</tags>                | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
+| **[[#Censer]]**                                                                  | Medium | **1:** <br>**2:**                                                                                         |
+| <tags>[[Conduit\|Conduit 1]] [[Melee\|Melee 1]] [[One-Handed]]</tags>            | <      | <                                                                                                         |
+|                                                                                  | <      | <                                                                                                         |
 ## Stats
 
 ### Wand
@@ -286,7 +286,7 @@ Tags: [[Melee]] 1, [[One-Handed]]
 **[[Conduit#Elements|Elements]]:** [[Elemental Type|Fire]], [[Elemental Type|Water]], [[Elemental Type|Air]], [[Elemental Type|Earth]], [[Elemental Type|Light]], [[Elemental Type|Dark]]
 **[[Conduit#Additional Spells|Additional Spells]]:** [[Genera]]
 **Weapon Focus 1**: All [[Arts/index|Arts]] with [[Range]] may use this weapon's [[Conduit|Conduit Range]] for targeting.
-**Weapon Focus 2**: 
+**Weapon Focus 2**: This weapon and all [[Arts/index|Arts]] gain [[Arcing]] when using it's [[Range]] for targeting.
 **Tags**: [[Conduit|Conduit 15]] [[Two-Handed]]
 
 ### Orb
@@ -297,8 +297,8 @@ Tags: [[Melee]] 1, [[One-Handed]]
 This weapon can be Deployed as an [[Inventory]] action as a [[Size|Size 1/2]] \[[[Health Points|1]], [[Defence|15]], [[Deflection|5]], [[Sturdy|0]]] [[Object]]
 While you have both hands free, you may use it as a [[Conduit]] to cast [[Arts/index|Arts]] as if you were in its location.
 **Weapon Focus 1**: This weapon gains [[Speed|Speed 3]] and may [[Normal Move]] when you take the [[Move]] action.
-**Weapon Focus 2**: 
-**Tags**: [[Conduit|Conduit 5]] [[Two-Handed]] [[Arcing]] [[Deployable]]
+**Weapon Focus 2**: Gains [[Conduit|Conduit 0]] [[Circle|Circle 1]] 
+**Tags**: [[Conduit|Conduit 5]] [[Two-Handed]] [[Deployable]]
 
 ### Censer
 **Damage**: Medium
