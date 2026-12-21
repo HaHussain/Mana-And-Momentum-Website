@@ -48,32 +48,33 @@ The [[Fortress]] gains +1 [[Speed]].
 
 # Abilities
 ## Animal Companion
-The Pathfinder gains a [[Beast]] [[Companion]], choose one of the three following companions:
+The Pathfinder gains a [[Beast]] [[Companion]],
 The Pathfinder's [[Companion]] gains 1 [[Companion#Traits|Trait]].
 If the Pathfinder's [[Companion]] has any [[Movement Types]], then the Pathfinder is considered as having them for [[Navigating]] and [[Scouting]].
 
-A [[Size]] 1/2 [[Fly|Flying]] scouting animal:
-- The [[Companion]] can take the [[Extra]]: [[Mark]] action.
+
+A [[Size]] 1/2 [[Fly|Flying]] [[Companion#Scout|Scout]] [[Beast]]:
 - While the Pathfinder's [[Companion]] is in their [[Seek]], the [[Companion]]'s [[Seek]] counts as theirs.
 - While [[Scouting]], your scouting [[Range]] increases by +1 without spending points.
 
-A [[Size]] 1 [[Climb|Climbing]] battle animal:
-- The [[Companion]] can take the [[Extra]]: Standard [[Attack]] action.
-- The [[Companion]] can use any of your [[Technique|Techniques]].
+A [[Size]] 1 [[Climb|Climbing]] [[Companion#Ravager|Ravager]] [[Beast]]:
+- The [[Companion]] can use any of your [[Technique|Techniques]] and any features that improve your [[Attack]] action apply to it.
 - While [[Navigating]], it costs -1 points less to track; and you may spend 1 Point - [[Help]] to give all other roles 1 point.
 
-A [[Size]] 2 riding animal:
-- The [[Companion]] can take the [[Extra]]: [[Move]] action.
+A [[Size]] 2 [[Companion#Steed|Steed]] [[Beast]]:
 - While riding your [[Companion]], any of your Movement bonuses apply to it.
 - While [[Handling]], any of your Movement bonuses apply to your steeds.
 
 
 ## Tracker
 The Pathfinder gains Weapon Focus 1 with 2 [[Ranged]] [[Weapons]] of their choice.
-The Pathfinder gains +1 [[Speed]] and when they roll a [[Traverse]] roll to climb, any [[Rules/Rolls/index#Dice Value|roll]] on a d20 less than a 10 is considered to be a 10.
+The Pathfinder gains +1 [[Speed]].
 
 When the Pathfinder consumes [[Marked]] for a [[Strike]] and [[Miss|Misses]], they do not consume [[Marked]].
 When the Pathfinder applies [[Marked]], the action gains the [[Curse]] tag, it lasts for an hour, and they can spend a [[Momentum]] to apply [[Marked]] to a [[Rules/Characters/index|Character]] or [[Object]] they, or their [[#Animal Companion|Companion]] has seen before, if they do, it lasts for a day.
+
+
+## Wilderness Explorer
 
 The Pathfinder spends 1 less point creating a [[Rules/Exploration/index#Paths|Path]] and while [[Navigating]] the Pathfinder spends 1 less Navigation Point to not get lost.
 
