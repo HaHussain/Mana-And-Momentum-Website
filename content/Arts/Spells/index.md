@@ -25,6 +25,7 @@ There are generally three tiers of committed mana, in descending order they are:
 ## Reclaiming
 
 Committed mana stays on the spell until the [[Reclaim]] action is taken, the tier it is committed at effects how to [[Reclaim]] that mana.
+When Mana is reclaimed from a spell that spell ends if it is still ongoing.
 
 Committing Mana for a day: 
 Mana committed for a day can only be [[Reclaim|Reclaimed]] during a [[Rules/Resting/index|Rest]].
